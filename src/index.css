@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: radial-gradient(circle at center, #1e4d46 0%, #0f172a 100%);
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  padding-top: 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #a3e635;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #94a3b8;
+  margin: 0;
+}
+
+#player {
+  background-color: #1a1a1a;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  margin-bottom: 3rem;
+}
+
+#player h2 {
+  color: #e2e8f0;
+  font-size: 1.3rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-weight: normal;
+}
+
+#player p {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+}
+
+#player input {
+  padding: 10px 15px;
+  border: 2px solid #38bdf8;
+  background-color: #1a1a1a;
+  color: white;
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+}
+
+#player button {
+  padding: 10px 20px;
+  background-color: #4ade80;
+  color: #0f172a;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: inherit;
+}
+
+#challenges {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 30px !important;
+  width: 100% !important;
+  max-width: 900px !important;
+  margin: 0 auto 40px auto !important;
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+}
+
+#challenges , section,
+.challenge-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(145deg, #00e5e9, #00bfc9);
+  color: #06363d;
+  border: 1px solid #35ffff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  min-height: 220px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 229, 233, 0.25);
+  transition: all 0.3s ease;
+}
+
+.challenge-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 0 28px rgba(0, 229, 233, 0.55);
+}
+
+.challenge-card h2 {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.challenge-card button {
+  background: #06363d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 24px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.challenge-card button:hover {
+  background: #021f25;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+}
+
+.challenge-card p {
+  margin: 15px 0;
+}
+
